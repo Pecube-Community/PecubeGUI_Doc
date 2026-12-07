@@ -27,7 +27,7 @@ PecubeGUI
 
 | The appraisal stage of the Neighbourhood Algorithm (NA) will be implemented and made available in PecubeGUI. The python package *neighpy* (https://neighpy.readthedocs.io/en/latest/, by Augie Marignier) will be implemented. The apprasail stage of NA enable inferring Bayesian quantities (e.g., Posterior probability distribution of model parameters) from NA-Pecube inversion.
 |
-| **Scheduled release:** November-December 2026.
+| **Scheduled release:** Early 2027.
 
 .. rst-class:: section-header
 
@@ -52,7 +52,7 @@ Pecube
 | The integration of these methods within Pecube will provide a unified framework for modeling both trapped-charge and conventional thermochronometric systems, enabling improved constraints on recent exhumation rates, transient erosion events, and the thermal evolution of the shallow crust during the Quaternary.
 | To know more about trapped-charge techniques: https://www.sciencedirect.com/science/article/pii/S0009254116304004
 |
-| **Scheduled release:** Early 2027
+| **Scheduled release:** Early-mid 2027
 
 *Pecube version 5*
 ---------------------
@@ -61,4 +61,4 @@ Pecube
 
 | Pecube's code will be reformated as a modular fortran library to enable coupling Pecube with any landscape evolution model. Within the year 2027, Pecube will be coupled with the glacial landscape evolution model IGM (Jouvet and Cordonnier, 2023) within the Swiss National fundation funded project "How (do) glaciers buzzsaw?" (grant number: 10008344).
 |
-| **Scheduled release:** Late 2027 - Early 2028
+| **Scheduled release:** Mid-late 2027
