@@ -179,7 +179,6 @@ html_context = {
     "github_user": "Pecube-Community",
     "github_repo": "PecubeGUI",
     "github_version": "main",
-    "conf_py_path": "/",
 }
 
 hoverxref_auto_ref = True
