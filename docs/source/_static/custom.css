@@ -8,4 +8,15 @@
     margin-bottom: 1rem;
     font-weight: 600;
     text-align: centre;
+    font-family: Arial;
+}
+
+/* Main text */
+body {
+    font-family: Helvetica;
+}
+
+/* Sidebar navigation */
+.wy-menu-vertical {
+    font-family: Arial;
 }
