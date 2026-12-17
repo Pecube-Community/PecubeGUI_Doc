@@ -175,10 +175,6 @@ html_context = {
     "conf_py_path": f"/docs/{docset}/",
     # Use to generate the Plausible "data-domain" attribute from the template
     "plausible_domain": f"{os.environ.get('READTHEDOCS_PROJECT')}.readthedocs.io",
-    "display_github": True,
-    "github_user": "Pecube-Community",
-    "github_repo": "PecubeGUI",
-    "github_version": "main",
 }
 
 hoverxref_auto_ref = True
