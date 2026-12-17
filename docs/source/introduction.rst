@@ -2,11 +2,13 @@
 Introduction
 ============
 
+--------------------------  
+
 .. _introduction:
 
 Let's start here with a quick introduction of the interface.
 
-When opening PecubeGUI, a window will show up with a welcome message (Figure 1). This is the main window where you can access all the functionalities. Here, I give a brief overview of the access.
+When opening PecubeGUI, a window will show up with a welcome message (Figure 1). This is the main window from which to have access to all the functionalities.
 
 .. figure:: ../images/Introduction.png
     :scale: 30
@@ -23,11 +25,12 @@ The numbers on Figure 1 give access to the followings:
   - *Exit*: quit PecubeGUI. 
   All these actions can be called with keyboard shortcuts, found next to the action labels.
 
-2. **Edit menu**. Here you can access some preferences for the GUI:
+2. **Edit menu**. Gives access to some preference for the GUI:
 
   - *Preferences*:
       +	GUI theme: ‘Dark’ or ‘White’. Default is ‘Dark’.
       + Show Console: allows to show a console when running Pecube, that shows some Pecube running outputs.
+      + Use predicted elevations: when plotting predicted ages as age vs elevation plots, report predicted or observed elevations for each sample. 
       
 3. **New input file**. Open a new Pecube project.
 
