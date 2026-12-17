@@ -1,11 +1,12 @@
 {% extends "!breadcrumbs.html" %}
 
 {% block breadcrumbs_aside %}
-<li class="wy-breadcrumbs-aside">
-  <a href="https://github.com/Pecube-Community/PecubeGUI"
-     target="_blank"
-     rel="noopener noreferrer">
-    GitHub Repository
-  </a>
-</li>
+  {{ super() }}
+  <li class="wy-breadcrumbs-aside">
+    <a href="https://github.com/Pecube-Community/PecubeGUI"
+       target="_blank"
+       rel="noopener noreferrer">
+       GitHub Repository
+    </a>
+  </li>
 {% endblock %}
