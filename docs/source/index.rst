@@ -38,7 +38,7 @@ Provide suggestions
 ===============================
 
 If you have any suggestion to improve the use of PecubeGUI, please you are very welcome ! Simply pull a request here:
-https://github.com/MBernAca/PecubeGUI_Doc/pulls
+https://github.com/orgs/Pecube-Community/discussions
 
 Bug report
 ----------
@@ -46,7 +46,7 @@ Bug report
 ===============================
 
 If you face a bug or a PecubeGUI crash, please feel free to report it here: 
-https://github.com/MBernAca/PecubeGUI_Doc/issues
+https://github.com/Pecube-Community/PecubeGUI/issues
 
 
 Acknowledgment
